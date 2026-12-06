@@ -1,0 +1,255 @@
+
+{
+  "buses": [
+    {
+      "bus_number": "1A",
+      "route": "Gandhipuram - Ukkadam",
+      "starting_point": "Gandhipuram",
+      "destination": "Ukkadam",
+      "stops": [
+        "Gandhipuram",
+        "Town Hall",
+        "Oppanakara Street",
+        "Ukkadam"
+      ],
+      "arrival_minutes": 8,
+      "status": "Running",
+      "timetable": [
+        {
+          "stop_times": [
+            { "stop": "Gandhipuram", "time": "09:00" },
+            { "stop": "Town Hall", "time": "09:05" },
+            { "stop": "Oppanakara Street", "time": "09:10" },
+            { "stop": "Ukkadam", "time": "09:15" }
+          ]
+        },
+        {
+          "stop_times": [
+            { "stop": "Gandhipuram", "time": "10:30" },
+            { "stop": "Town Hall", "time": "10:35" },
+            { "stop": "Oppanakara Street", "time": "10:40" },
+            { "stop": "Ukkadam", "time": "10:45" }
+          ]
+        },
+        {
+          "stop_times": [
+            { "stop": "Gandhipuram", "time": "17:00" },
+            { "stop": "Town Hall", "time": "17:05" },
+            { "stop": "Oppanakara Street", "time": "17:10" },
+            { "stop": "Ukkadam", "time": "17:15" }
+          ]
+        }
+      ]
+    },
+    {
+      "bus_number": "1D",
+      "route": "Ukkadam - Gandhipuram",
+      "starting_point": "Ukkadam",
+      "destination": "Gandhipuram",
+      "stops": [
+        "Ukkadam",
+        "Oppanakara Street",
+        "Town Hall",
+        "Gandhipuram"
+      ],
+      "arrival_minutes": 10,
+      "status": "Running",
+      "timetable": [
+        {
+          "stop_times": [
+            { "stop": "Ukkadam", "time": "09:20" },
+            { "stop": "Oppanakara Street", "time": "09:25" },
+            { "stop": "Town Hall", "time": "09:30" },
+            { "stop": "Gandhipuram", "time": "09:35" }
+          ]
+        },
+        {
+          "stop_times": [
+            { "stop": "Ukkadam", "time": "16:45" },
+            { "stop": "Oppanakara Street", "time": "16:50" },
+            { "stop": "Town Hall", "time": "16:55" },
+            { "stop": "Gandhipuram", "time": "17:00" }
+          ]
+        },
+        {
+          "stop_times": [
+            { "stop": "Ukkadam", "time": "17:15" },
+            { "stop": "Oppanakara Street", "time": "17:20" },
+            { "stop": "Town Hall", "time": "17:25" },
+            { "stop": "Gandhipuram", "time": "17:30" }
+          ]
+        }
+      ]
+    },
+    {
+      "bus_number": "2B",
+      "route": "Gandhipuram - Singanallur",
+      "starting_point": "Gandhipuram",
+      "destination": "Singanallur",
+      "stops": [
+        "Gandhipuram",
+        "Lakshmi Mills",
+        "Peelamedu",
+        "Hope College",
+        "Singanallur"
+      ],
+      "arrival_minutes": 5,
+      "status": "Running",
+      "timetable": [
+        {
+          "stop_times": [
+            { "stop": "Gandhipuram", "time": "09:15" },
+            { "stop": "Lakshmi Mills", "time": "09:20" },
+            { "stop": "Peelamedu", "time": "09:30" },
+            { "stop": "Hope College", "time": "09:35" },
+            { "stop": "Singanallur", "time": "09:45" }
+          ]
+        },
+        {
+          "stop_times": [
+            { "stop": "Gandhipuram", "time": "10:15" },
+            { "stop": "Lakshmi Mills", "time": "10:20" },
+            { "stop": "Peelamedu", "time": "10:30" },
+            { "stop": "Hope College", "time": "10:35" },
+            { "stop": "Singanallur", "time": "10:45" }
+          ]
+        },
+        {
+          "stop_times": [
+            { "stop": "Gandhipuram", "time": "17:15" },
+            { "stop": "Lakshmi Mills", "time": "17:20" },
+            { "stop": "Peelamedu", "time": "17:30" },
+            { "stop": "Hope College", "time": "17:35" },
+            { "stop": "Singanallur", "time": "17:45" }
+          ]
+        }
+      ]
+    },
+    {
+      "bus_number": "2D",
+      "route": "Singanallur - Gandhipuram",
+      "starting_point": "Singanallur",
+      "destination": "Gandhipuram",
+      "stops": [
+        "Singanallur",
+        "Hope College",
+        "Peelamedu",
+        "Lakshmi Mills",
+        "Gandhipuram"
+      ],
+      "arrival_minutes": 15,
+      "status": "Running",
+      "timetable": [
+        {
+          "stop_times": [
+            { "stop": "Singanallur", "time": "09:45" },
+            { "stop": "Hope College", "time": "09:55" },
+            { "stop": "Peelamedu", "time": "10:00" },
+            { "stop": "Lakshmi Mills", "time": "10:10" },
+            { "stop": "Gandhipuram", "time": "10:20" }
+          ]
+        },
+        {
+          "stop_times": [
+            { "stop": "Singanallur", "time": "17:00" },
+            { "stop": "Hope College", "time": "17:10" },
+            { "stop": "Peelamedu", "time": "17:15" },
+            { "stop": "Lakshmi Mills", "time": "17:25" },
+            { "stop": "Gandhipuram", "time": "17:35" }
+          ]
+        },
+        {
+          "stop_times": [
+            { "stop": "Singanallur", "time": "17:30" },
+            { "stop": "Hope College", "time": "17:40" },
+            { "stop": "Peelamedu", "time": "17:45" },
+            { "stop": "Lakshmi Mills", "time": "17:55" },
+            { "stop": "Gandhipuram", "time": "18:05" }
+          ]
+        }
+      ]
+    },
+    {
+      "bus_number": "5C",
+      "route": "Ukkadam - Saibaba Colony",
+      "starting_point": "Ukkadam",
+      "destination": "Saibaba Colony",
+      "stops": [
+        "Ukkadam",
+        "Town Hall",
+        "Gandhipark",
+        "Saibaba Colony"
+      ],
+      "arrival_minutes": 12,
+      "status": "Running",
+      "timetable": [
+        {
+          "stop_times": [
+            { "stop": "Ukkadam", "time": "09:30" },
+            { "stop": "Town Hall", "time": "09:40" },
+            { "stop": "Gandhipark", "time": "09:50" },
+            { "stop": "Saibaba Colony", "time": "10:00" }
+          ]
+        },
+        {
+          "stop_times": [
+            { "stop": "Ukkadam", "time": "10:45" },
+            { "stop": "Town Hall", "time": "10:55" },
+            { "stop": "Gandhipark", "time": "11:05" },
+            { "stop": "Saibaba Colony", "time": "11:15" }
+          ]
+        },
+        {
+          "stop_times": [
+            { "stop": "Ukkadam", "time": "17:30" },
+            { "stop": "Town Hall", "time": "17:40" },
+            { "stop": "Gandhipark", "time": "17:50" },
+            { "stop": "Saibaba Colony", "time": "18:00" }
+          ]
+        }
+      ]
+    },
+    {
+      "bus_number": "5D",
+      "route": "Saibaba Colony - Ukkadam",
+      "starting_point": "Saibaba Colony",
+      "destination": "Ukkadam",
+      "stops": [
+        "Saibaba Colony",
+        "Gandhipark",
+        "Town Hall",
+        "Ukkadam"
+      ],
+      "arrival_minutes": 18,
+      "status": "Running",
+      "timetable": [
+        {
+          "stop_times": [
+            { "stop": "Saibaba Colony", "time": "09:00" },
+            { "stop": "Gandhipark", "time": "09:10" },
+            { "stop": "Town Hall", "time": "09:20" },
+            { "stop": "Ukkadam", "time": "09:30" }
+          ]
+        },
+        {
+          "stop_times": [
+            { "stop": "Saibaba Colony", "time": "16:45" },
+            { "stop": "Gandhipark", "time": "16:55" },
+            { "stop": "Town Hall", "time": "17:05" },
+            { "stop": "Ukkadam", "time": "17:15" }
+          ]
+        },
+        {
+          "stop_times": [
+            { "stop": "Saibaba Colony", "time": "17:30" },
+            { "stop": "Gandhipark", "time": "17:40" },
+            { "stop": "Town Hall", "time": "17:50" },
+            { "stop": "Ukkadam", "time": "18:00" }
+          ]
+        }
+      ]
+    }
+  ]
+}
+
+
